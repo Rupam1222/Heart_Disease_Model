@@ -149,7 +149,7 @@ def prediction_page():
         smoke = st.selectbox("Smoking", ["yes", "no"])
         alco = st.selectbox("Alcohol", ["yes", "no"])
         physical_active = st.selectbox("Physically Active", ["yes", "no"])
-        body_fitness = st.selectbox("Body Fitness", ["healthy_weight", "overweight", "obesity"])
+        body_fitness = st.selectbox("Body Fitness", ["healthy_weight", "overweight","underWeight", "obesity"])
 
     if st.button("Predict"):
         input_df = pd.DataFrame([{ 
@@ -295,3 +295,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
