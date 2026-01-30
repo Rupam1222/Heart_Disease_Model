@@ -143,7 +143,7 @@ def prediction_page():
     with col2:
         cholesterol = st.selectbox("Cholesterol", ["normal", "above_normal", "very_high"])
         gluc = st.selectbox("Glucose", ["normal", "above_normal", "very_high"])
-        blood_pressure = st.selectbox("Blood Pressure", ["normal", "prehypertension", "hypertension"])
+        blood_pressure = st.selectbox("Blood Pressure", ["normal", "prehypertension", "hypertension", "elevated"])
 
     with col3:
         smoke = st.selectbox("Smoking", ["yes", "no"])
@@ -295,4 +295,5 @@ def main():
 
 if __name__ == "__main__":
     main()
+
 
